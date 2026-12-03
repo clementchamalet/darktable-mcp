@@ -1,0 +1,8 @@
+mcp>=1.2,<2
+pillow
+numpy
+onnxruntime
+opencv-python-headless
+# film_looks only
+scipy
+pillow-heif

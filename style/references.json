@@ -1,0 +1,9 @@
+{
+ "_about": "One entry per file in references/, keyed by file name. 'direction' names the art direction, 'what_matters' says what makes the image, 'vocabulary' gives film stocks or photographers that describe it. 'owner_notes' is yours: when filled in, it takes precedence over the rest.",
+ "example.jpg": {
+  "direction": "golden-hour film",
+  "what_matters": "Very low grazing sun: only the bodies and the sail catch the gold, everything else sits in the blue evening shadow. Slate blue to pale peach sky gradient, navy sea. Two colour worlds that do not mix.",
+  "vocabulary": "Kodak Ektar / Portra 160 at sunset, travel magazine photography",
+  "owner_notes": ""
+ }
+}

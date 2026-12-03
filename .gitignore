@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+
+# Local data: photos, renders and caches never go to Git
+.cache/
+inbox/
+exports/
+references/*
+!references/README.md
+style/reference_stats.json
+film_looks/output/
+film_looks/versions/
+
+# Local files
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+._*
